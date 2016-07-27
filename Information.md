@@ -1,7 +1,3 @@
-Overview of gslab-econ/template/
-=================================
-
-
 This repository serves as a template for GSLab repository. This wiki contains a brief overview of some of the
 practices that its design reflects.
 
