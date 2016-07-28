@@ -12,6 +12,9 @@ Not to be committed to the GitHub repository:
 - /data/: for data drawn upon by scripts in /source/; and 
 - /results/: for the larger outputs of /source/ scripts.
 
+The make.py script
+------------------
+
 Subdirectories of the /source/ directory should each have a make.py script that executes the subdirectory's code in a logical way. A make.py script should generally:
 
 - Access the GSLab Python library,
