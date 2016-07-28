@@ -1,14 +1,14 @@
 This page outlines how some of the GSLab directory principles should be 
 implemented in the organisation's repositories. Repositories should have the following directories: 
 
-To be committed to the GitHub repository:
------------------------------------------
+Project directories to be committed to the GitHub repository:
+-------------------------------------------------------------
 - /source/: for code specific to a given subtopic or a task; 
 - /output/: for log files and small outputs; and 
 - /lib/: for general code libraries drawn upon by multiple scripts in /source/. 
 
-Not to be committed to the GitHub repository:
----------------------------------------------
+Project directories not to be committed to the GitHub repository:
+-----------------------------------------------------------------
 - /data/: for data drawn upon by scripts in /source/; and 
 - /results/: for the larger outputs of /source/ scripts.
 
