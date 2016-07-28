@@ -1,5 +1,3 @@
-This repository serves as a template for GSLab repository. This wiki contains a brief overview of some of the practices that its design reflects.
-
 Repositories should have the following directories: To be committed to the GitHub repository: - /source/: for code specific to a given subtopic or a task; - /output/: for log files and small outputs; and - /lib/: for general code libraries drawn upon by multiple scripts in /source/. Not to be committed to the GitHub repository: - /data/: for data drawn upon by scripts in /source/; and - /results/: for the larger outputs of /source/ scripts.
 
 Subdirectories of the /source/ directory should each have a make.py script that executes the subdirectory's code in a logical way. A make.py script should generally:
