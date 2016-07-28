@@ -1,1 +1,1 @@
-This is the wiki for the GSLab template repository. 
+This repository serves as a template for GSLab repository. This wiki contains a brief overview of some of the practices that its design reflects.
