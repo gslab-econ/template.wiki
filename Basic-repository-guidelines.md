@@ -1,4 +1,5 @@
-Repositories should have the following directories: 
+This page outlines how some of the GSLab directory principles should be 
+implemented in the organisation's repositories. Repositories should have the following directories: 
 
 To be committed to the GitHub repository:
 -----------------------------------------
